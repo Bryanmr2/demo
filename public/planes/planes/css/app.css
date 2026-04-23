@@ -1,0 +1,343 @@
+.container-view {
+    min-height: 380px;
+    background-color: rgba(209, 209, 209, 0.200);
+}
+
+.container-header {
+    min-height: 50px;
+}
+
+.container-content {
+    min-height: 280px;
+}
+
+.container-footer {
+    min-height: 50px;
+}
+
+@media (min-width: 481px) {
+    .border-section {
+        border-left: 2px solid rgb(170, 170, 170);
+        height: 250px;
+    }
+    .text-cel {
+        display: none;
+    }
+}
+
+@media (max-width: 480px) {
+    .container-view {
+        min-height: 380px;
+        background-color: rgba(209, 209, 209, 0.200);
+        margin: 0 !important;
+        padding: 0;
+    }
+    .container-header {
+        min-height: 50px;
+        margin: 0 !important;
+        padding: 0;
+    }
+    .container-content {
+        min-height: 280px;
+        margin: 0 !important;
+        padding: 0;
+    }
+    .container-footer {
+        min-height: 50px;
+        margin: 0 !important;
+        padding: 0;
+    }
+    .border-section {
+        display: none;
+    }
+    [class*='col-md'] {
+        padding: 0;
+    }
+    .row {
+        margin: 0 !important;
+        padding: 2px !important;
+    }
+    .text-cel {
+        display: block;
+    }
+}
+
+.btn-circle.btn-xl {
+    width: 70px;
+    height: 70px;
+    padding: 10px 16px;
+    border-radius: 35px;
+    font-size: 24px;
+    line-height: 1.33;
+}
+
+.btn-circle {
+    width: 30px;
+    height: 30px;
+    padding: 6px 0px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 12px;
+    line-height: 1.42857;
+    background-color: white;
+}
+
+.btn-circle-sm {
+    width: 20px;
+    height: 20px;
+    padding: 3px 0px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 10px;
+    line-height: 1.42857;
+    background-color: white;
+}
+
+.btn-active {
+    background-color: rgba(6, 79, 147);
+    color: white;
+}
+
+.preloader {
+    width: 100%;
+    height: 100%;
+    top: 0px;
+    position: fixed;
+    z-index: 99999;
+    background: #fff;
+}
+
+.lds-ripple {
+    display: inline-block;
+    position: relative;
+    width: 64px;
+    height: 64px;
+    position: absolute;
+    top: calc(50% - 3.5px);
+    left: calc(50% - 3.5px);
+}
+
+.lds-ripple .lds-pos {
+    position: absolute;
+    border: 2px solid #2962FF;
+    opacity: 1;
+    border-radius: 50%;
+    -webkit-animation: lds-ripple 1s cubic-bezier(0, 0.1, 0.5, 1) infinite;
+    animation: lds-ripple 1s cubic-bezier(0, 0.1, 0.5, 1) infinite;
+}
+
+.lds-ripple .lds-pos:nth-child(2) {
+    -webkit-animation-delay: -0.5s;
+    animation-delay: -0.5s;
+}
+
+@-webkit-keyframes lds-ripple {
+    0% {
+        top: 28px;
+        left: 28px;
+        width: 0;
+        height: 0;
+        opacity: 0;
+    }
+    5% {
+        top: 28px;
+        left: 28px;
+        width: 0;
+        height: 0;
+        opacity: 1;
+    }
+    100% {
+        top: -1px;
+        left: -1px;
+        width: 58px;
+        height: 58px;
+        opacity: 0;
+    }
+}
+
+@keyframes lds-ripple {
+    0% {
+        top: 28px;
+        left: 28px;
+        width: 0;
+        height: 0;
+        opacity: 0;
+    }
+    5% {
+        top: 28px;
+        left: 28px;
+        width: 0;
+        height: 0;
+        opacity: 1;
+    }
+    100% {
+        top: -1px;
+        left: -1px;
+        width: 58px;
+        height: 58px;
+        opacity: 0;
+    }
+}
+
+
+/* Style the Image Used to Trigger the Modal */
+
+.imagenCapilla {
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.imagenCapilla:hover {
+    opacity: 0.7;
+}
+
+
+/* The Modal (background) */
+
+.modal-img {
+    display: none;
+    /* Hidden by default */
+    position: fixed;
+    /* Stay in place */
+    z-index: 1;
+    /* Sit on top */
+    padding-top: 100px;
+    /* Location of the box */
+    left: 0;
+    top: 0;
+    width: 100%;
+    /* Full width */
+    height: 100%;
+    /* Full height */
+    overflow: auto;
+    /* Enable scroll if needed */
+    background-color: rgb(0, 0, 0);
+    /* Fallback color */
+    background-color: rgba(0, 0, 0, 0.9);
+    /* Black w/ opacity */
+}
+
+
+/* Modal Content (Image) */
+
+.modal-content {
+    margin: auto;
+    display: block;
+    width: 80%;
+    max-width: 700px;
+}
+
+
+/* Caption of Modal Image (Image Text) - Same Width as the Image */
+
+#caption {
+    margin: auto;
+    display: block;
+    width: 80%;
+    max-width: 700px;
+    text-align: center;
+    color: #ccc;
+    padding: 10px 0;
+    height: 150px;
+}
+
+
+/* Add Animation - Zoom in the Modal */
+
+.modal-content,
+#caption {
+    animation-name: zoom;
+    animation-duration: 0.6s;
+}
+
+@keyframes zoom {
+    from {
+        transform: scale(0)
+    }
+    to {
+        transform: scale(1)
+    }
+}
+
+
+/* The Close Button */
+
+.close {
+    position: absolute;
+    top: 15px;
+    right: 35px;
+    color: #f1f1f1;
+    font-size: 40px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.close:hover,
+.close:focus {
+    color: #bbb;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+
+/* 100% Image Width on Smaller Screens */
+
+@media only screen and (max-width: 700px) {
+    .modal-content {
+        width: 100%;
+    }
+}
+
+.link-sm {
+    width: 100%;
+    margin-top: .25rem;
+    font-size: 80%;
+    color: rgba(6, 79, 147);
+    cursor: pointer;
+}
+
+.btn-blue {
+    background-color: rgba(6, 79, 147);
+    color: white;
+    font-weight: 800;
+}
+
+
+/* Texto */
+
+.text-title {
+    color: rgba(6, 79, 147);
+    src: url("../fonts/MerriweatherSans-ExtraBold.ttf");
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.text-subtitle {
+    color: rgba(6, 79, 147);
+    src: url("../fonts/MerriweatherSans-ExtraBold.ttf");
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.text-small {
+    color: rgba(6, 79, 147);
+    src: url("../fonts/MerriweatherSans-ExtraBold.ttf");
+    font-size: 12px;
+    font-weight: 400;
+}
+
+.text-subtitle-form {
+    color: rgba(6, 79, 147);
+    src: url("../fonts/MerriweatherSans-ExtraBold.ttf");
+    font-size: 15px;
+    font-weight: 600;
+    border-left: 2px solid rgba(6, 79, 147);
+}
+
+.text-subtitle-dark {
+    color: rgb(0, 0, 0);
+    src: url("../fonts/MerriweatherSans-ExtraBold.ttf");
+    font-size: 18px;
+    font-weight: 400;
+}
